@@ -87,13 +87,11 @@ const enemyDatabase = {
     "mega joe": { name: "Mega Joe", type: "Boss", health: 2000, waves: 0, encounter: "Sandbox" },
     "baby": { name: "Baby", type: "Elite Fodder", health: 200, waves: 0, encounter: "Sandbox" },
     "jetnuker": { name: "JetNuker", type: "Boss", health: 250, waves: 0, encounter: "Sandbox" },
-    "mart": { name: "Mart", type: "Boss", health: 3500, waves: 15, encounter: "Wave 4 siege" },
     "squad infantry": { name: "Squad Infantry", type: "Elite Fodder", health: 200, waves: 0, encounter: "Sandbox" },
     "old apu": { name: "Old APU", type: "Mech", health: 2000, waves: 0, encounter: "Sandbox" },
     "operator": { name: "Operator", type: "Advanced", health: 200, waves: 0, encounter: "Sandbox" },
     "apc": { name: "APC", type: "Mech", health: 2500, waves: 0, encounter: "Sandbox" },
     "icarus": { name: "Icarus", type: "Boss", health: 500, waves: 0, encounter: "Sandbox" },
-    "celestial": { name: "Celestial", type: "Boss", health: 5000, waves: 0, encounter: "Sandbox" },
 };
 
 // XP on Kill values (used by the Experienced bounty modifier)
@@ -110,7 +108,6 @@ const ATTRITION_XP_ON_KILL = {
     "conflagrator": 50,
     "fuel tank (conflagrator)": 50,
     "fuel tank (cremator)": 50,
-    "celestial": 50,
     "icarus": 50,
     "achilles (ht)": 50,
     "level 1 building": 100,
@@ -188,7 +185,6 @@ const ATTRITION_XP_ON_KILL = {
     "mega joe": 50,
     "baby": 50,
     "jetnuker": 50,
-    "mart": 50,
     "squad infantry": 50,
     "old apu": 50,
     "operator": 50,

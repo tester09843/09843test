@@ -119,8 +119,6 @@ const enemyDatabase = {
     "mega joe": { name: "Mega Joe", type: "Boss", health: 2000, waves: 0, encounter: "Sandbox", xpOnKill: 50 },
     "baby": { name: "Baby", type: "Elite Fodder", health: 200, waves: 0, encounter: "Sandbox", xpOnKill: 50 },
     "jetnuker": { name: "JetNuker", type: "Boss", health: 250, waves: 0, encounter: "Sandbox", xpOnKill: 50 },
-    "mart": { name: "Mart", type: "Boss", health: 3500, waves: 15, encounter: "Wave 4 siege", xpOnKill: 50 },
-    "martbreaker": { name: "Martbreaker", type: "Boss", health: 0, waves: 0, encounter: "Sandbox", xpOnKill: 0 },
     "squad infantry": { name: "Squad Infantry", type: "Elite Fodder", health: 200, waves: 0, encounter: "Sandbox", xpOnKill: 50 },
     "squad gunner": { name: "Squad Gunner", type: "Elite Advanced", health: 100, waves: 0, encounter: "Sandbox", xpOnKill: 150 },
     "squad medic": { name: "Squad Medic", type: "Elite Advanced", health: 100, waves: 0, encounter: "Sandbox", xpOnKill: 50 },
@@ -222,7 +220,6 @@ const enemyDatabase = {
     "helisentry": { name: "Helisentry", type: "Boss", health: 1500, waves: 0, encounter: "Sandbox", xpOnKill: 50 },
     "helisentry (left)": { name: "Helisentry (Left)", type: "Boss", health: 1500, waves: 0, encounter: "Sandbox", xpOnKill: 50 },
     "helisentry (right)": { name: "Helisentry (Right)", type: "Boss", health: 1500, waves: 0, encounter: "Sandbox", xpOnKill: 50 },
-    "celestial": { name: "Celestial", type: "Boss", health: 5000, waves: 0, encounter: "Sandbox", xpOnKill: 50 },
 };
 
 const encounterOrder = [
