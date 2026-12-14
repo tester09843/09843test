@@ -1442,3 +1442,78 @@ body.practice-menu-body {
 .reset-timer-btn:active {
     transform: scale(0.97);
 }
+
+/* ---- Daily mode cooldown panel ---- */
+.daily-cooldown {
+    margin: 1rem auto;
+    padding: 0.9rem 1.6rem;
+    max-width: 320px;
+    text-align: center;
+    border: 1px solid rgba(150, 150, 150, 0.5);
+    border-radius: 8px;
+    background: rgba(0, 0, 0, 0.45);
+}
+
+.daily-cooldown-title {
+    font-weight: 800;
+    font-size: 1.1rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+.daily-cooldown-label {
+    margin-top: 0.4rem;
+    font-size: 0.85rem;
+    opacity: 0.8;
+}
+
+.daily-countdown {
+    margin-top: 0.2rem;
+    font-size: 1.8rem;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+}
+
+/* ---- Daily button in the mode menus: greyed out once today's daily is done ---- */
+.daily-row {
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
+.menu-btn.daily-locked,
+.menu-btn.daily-locked:hover {
+    opacity: 0.4;
+    cursor: not-allowed;
+    pointer-events: none;
+    color: #ffffff;
+    background: transparent;
+    border-color: #ffffff;
+}
+
+.daily-menu-timer {
+    position: absolute;
+    left: 100%;
+    top: 50%;
+    transform: translateY(-50%);
+    margin-left: 1rem;
+    white-space: nowrap;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 1.2rem;
+    font-variant-numeric: tabular-nums;
+    color: #00ffcc;
+}
+
+@media (max-width: 700px) {
+    .daily-menu-timer {
+        position: static;
+        transform: none;
+        margin: 0.4rem 0 0 0;
+        text-align: center;
+    }
+    .daily-row {
+        flex-direction: column;
+        align-items: center;
+    }
+}
